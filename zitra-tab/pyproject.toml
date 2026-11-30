@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zitra-tab"
+version = "3.5.0"
+description = "Zitra-Tab-3.5: Commercially Permissive Zero-Shot Tabular Foundation Engine (Apache-2.0 code; zero commercial restrictions)."
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+dependencies = [
+    "torch>=2.4.0",
+    "numpy>=1.26.0",
+    "pandas>=2.1.0",
+    "scikit-learn>=1.4.0",
+    "huggingface-hub>=0.32.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["zitra_tab*"]
