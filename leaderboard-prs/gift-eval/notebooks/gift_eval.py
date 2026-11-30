@@ -1,9 +1,9 @@
-"""Minimal official GIFT-Eval replication script for Zitra v3 (100% Pure Apache-2.0).
+"""Minimal official GIFT-Eval replication script for Zitra 3.5 (100% Pure Apache-2.0).
 
 Usage:
     pip install "zitra-forecast @ git+https://github.com/tomascupr/zitra-forecast.git" gift-eval
-    GIFT_EVAL=/path/to/gift_eval python gift_eval.py --model tomcupr/Zitra-Titan-v3
-    GIFT_EVAL=/path/to/gift_eval python gift_eval.py --model tomcupr/Zitra-Core-v3
+    GIFT_EVAL=/path/to/gift_eval python gift_eval.py --model tomcupr/Zitra-Titan-3.5
+    GIFT_EVAL=/path/to/gift_eval python gift_eval.py --model tomcupr/Zitra-Core-3.5
 """
 
 from __future__ import annotations
@@ -71,7 +71,7 @@ class ZitraGluonTSPredictor:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default="tomcupr/Zitra-Titan-v3")
+    ap.add_argument("--model", default="tomcupr/Zitra-Titan-3.5")
     ap.add_argument("--batch-size", type=int, default=48)
     ap.add_argument("--dataset", default="m4_hourly")
     ap.add_argument("--term", default="short")
