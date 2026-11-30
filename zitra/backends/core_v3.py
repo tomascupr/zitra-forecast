@@ -14,7 +14,6 @@ from __future__ import annotations
 from dataclasses import dataclass
 import json
 from pathlib import Path
-import numpy as np
 import torch
 from safetensors.torch import load_file
 from t0 import MaskType, T0Forecaster, TimeSeries, VariateType, batch_series

@@ -55,11 +55,11 @@ def build_holiday_covariates(
     """Return float32 array of shape ``(5, L)`` with known-future holiday & calendar features.
 
     Channels:
-      0. ``is_public_holiday`` — 1.0 on official public holidays for ``country``
-      1. ``is_pre_holiday``    — 1.0 on the calendar day immediately preceding a holiday
-      2. ``is_post_holiday``   — 1.0 on the calendar day immediately following a holiday
-      3. ``dow_sin``           — ``sin(2π * day_of_week / 7)``
-      4. ``dow_cos``           — ``cos(2π * day_of_week / 7)``
+      0. ``is_public_holiday``: 1.0 on official public holidays for ``country``
+      1. ``is_pre_holiday``:    1.0 on the calendar day immediately preceding a holiday
+      2. ``is_post_holiday``:   1.0 on the calendar day immediately following a holiday
+      3. ``dow_sin``:           ``sin(2*pi * day_of_week / 7)``
+      4. ``dow_cos``:           ``cos(2*pi * day_of_week / 7)``
     """
     ts = pd.DatetimeIndex(timestamps)
     L = len(ts)
