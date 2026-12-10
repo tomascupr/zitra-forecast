@@ -50,6 +50,16 @@ pred_df = model.predict_df(
 )
 ```
 
+## GIFT-Eval replication
+
+Submitted GIFT-Eval numbers for Zitra-Titan-3.5, Zitra-Core-3.5, and Zitra-Core-v3 are reproduced by [`leaderboard-prs/gift-eval/notebooks/gift_eval.py`](leaderboard-prs/gift-eval/notebooks/gift_eval.py). The script forecasts each config jointly. When a dataset includes `past_feat_dynamic_real`, those channels are passed as past covariates. Rolling windows are batched by forecast start.
+
+```bash
+pip install "zitra-forecast @ git+https://github.com/tomascupr/zitra-forecast.git" gift-eval
+GIFT_EVAL=/path/to/gift_eval python leaderboard-prs/gift-eval/notebooks/gift_eval.py \
+  --model tomcupr/Zitra-Core-3.5 --dataset bizitobs_application --term medium
+```
+
 ## License
 
 Apache License, Version 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
